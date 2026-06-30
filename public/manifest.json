@@ -1,0 +1,22 @@
+{
+  "short_name": "Vanguard",
+  "name": "Vanguard Tactical Commander",
+  "description": "An aggressive, proactive AI project manager and context-aware tactical tracker.",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/color/192/000000/alarm-clock.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://img.icons8.com/color/512/000000/alarm-clock.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#09090b",
+  "theme_color": "#e11d48",
+  "display": "standalone",
+  "orientation": "portrait"
+}

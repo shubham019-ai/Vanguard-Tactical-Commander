@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Tactical Commander",
+  "description": "An aggressive, proactive AI project manager that breaks down vague deadlines into structured, actionable, chronological action plans.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
